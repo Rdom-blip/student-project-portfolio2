@@ -1,0 +1,17 @@
+STUDENT PROJECT SUMMMARY 
+
+Project Name: Student Project Portfolio
+
+platform: Github
+
+Purpose:
+To learn how to create, manage, edit and save files using GitHub.
+
+Skills Practiced:
+1. Creating repositories.
+2. Editing README files.
+3. Creating project files.
+4. Saving changes.
+5. Managing project documentation
+
+Project Status: Completed
